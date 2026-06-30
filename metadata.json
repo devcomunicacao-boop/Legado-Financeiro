@@ -1,0 +1,6 @@
+{
+  "name": "Projeto Legado",
+  "description": "Aplicativo de controle financeiro familiar e empresarial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
